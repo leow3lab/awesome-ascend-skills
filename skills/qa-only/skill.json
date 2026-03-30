@@ -1,0 +1,15 @@
+{
+  "name": "qa-only",
+  "version": "1.1.0",
+  "description": "",
+  "author": "",
+  "license": "MIT",
+  "keywords": [],
+  "main": "skill.md",
+  "compatibility": {
+    "platforms": [
+      "claude-code",
+      "openclaw"
+    ]
+  }
+}
